@@ -1,0 +1,2 @@
+[console_scripts]
+explorer_node = autonomous_exploration.explorer_node:main

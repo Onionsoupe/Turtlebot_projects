@@ -1,0 +1,24 @@
+[0.580s] Invoking command in '/home/ian-gabriel/Turtlebot_projects/src/autonomous_exploration': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ian-gabriel/Turtlebot_projects/build/autonomous_exploration/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ian-gabriel/Turtlebot_projects/install/autonomous_exploration/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/autonomous_exploration build --build-base /home/ian-gabriel/Turtlebot_projects/build/autonomous_exploration/build install --record /home/ian-gabriel/Turtlebot_projects/build/autonomous_exploration/install.log --single-version-externally-managed install_data
+[0.775s] running egg_info
+[0.788s] writing ../../build/autonomous_exploration/autonomous_exploration.egg-info/PKG-INFO
+[0.788s] writing dependency_links to ../../build/autonomous_exploration/autonomous_exploration.egg-info/dependency_links.txt
+[0.788s] writing entry points to ../../build/autonomous_exploration/autonomous_exploration.egg-info/entry_points.txt
+[0.788s] writing requirements to ../../build/autonomous_exploration/autonomous_exploration.egg-info/requires.txt
+[0.788s] writing top-level names to ../../build/autonomous_exploration/autonomous_exploration.egg-info/top_level.txt
+[0.814s] reading manifest file '../../build/autonomous_exploration/autonomous_exploration.egg-info/SOURCES.txt'
+[0.815s] writing manifest file '../../build/autonomous_exploration/autonomous_exploration.egg-info/SOURCES.txt'
+[0.815s] running build
+[0.815s] running build_py
+[0.815s] copying autonomous_exploration/explorer_node.py -> /home/ian-gabriel/Turtlebot_projects/build/autonomous_exploration/build/lib/autonomous_exploration
+[0.815s] running install
+[0.820s] running install_lib
+[0.833s] copying /home/ian-gabriel/Turtlebot_projects/build/autonomous_exploration/build/lib/autonomous_exploration/explorer_node.py -> /home/ian-gabriel/Turtlebot_projects/install/autonomous_exploration/lib/python3.12/site-packages/autonomous_exploration
+[0.833s] byte-compiling /home/ian-gabriel/Turtlebot_projects/install/autonomous_exploration/lib/python3.12/site-packages/autonomous_exploration/explorer_node.py to explorer_node.cpython-312.pyc
+[0.835s] running install_data
+[0.835s] running install_egg_info
+[0.849s] removing '/home/ian-gabriel/Turtlebot_projects/install/autonomous_exploration/lib/python3.12/site-packages/autonomous_exploration-0.0.0-py3.12.egg-info' (and everything under it)
+[0.849s] Copying ../../build/autonomous_exploration/autonomous_exploration.egg-info to /home/ian-gabriel/Turtlebot_projects/install/autonomous_exploration/lib/python3.12/site-packages/autonomous_exploration-0.0.0-py3.12.egg-info
+[0.850s] running install_scripts
+[0.941s] Installing explorer_node script to /home/ian-gabriel/Turtlebot_projects/install/autonomous_exploration/lib/autonomous_exploration
+[0.941s] writing list of installed files to '/home/ian-gabriel/Turtlebot_projects/build/autonomous_exploration/install.log'
+[0.964s] Invoked command in '/home/ian-gabriel/Turtlebot_projects/src/autonomous_exploration' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ian-gabriel/Turtlebot_projects/build/autonomous_exploration/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ian-gabriel/Turtlebot_projects/install/autonomous_exploration/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/autonomous_exploration build --build-base /home/ian-gabriel/Turtlebot_projects/build/autonomous_exploration/build install --record /home/ian-gabriel/Turtlebot_projects/build/autonomous_exploration/install.log --single-version-externally-managed install_data
